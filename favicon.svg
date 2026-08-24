@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Iqbal Infra Projects">
+  <rect width="64" height="64" rx="14" fill="#1c1c1a"/>
+  <!-- Left Blue Building -->
+  <rect x="18" y="24" width="8" height="24" fill="#0073e6" rx="1"/>
+  <!-- Center Silver/White Building -->
+  <rect x="28" y="16" width="8" height="32" fill="#f7f5f0" rx="1"/>
+  <!-- Right Gold Building -->
+  <rect x="38" y="20" width="8" height="28" fill="#d4a574" rx="1"/>
+  <!-- Base roofs/horizon -->
+  <path d="M14 48 L32 38 L50 48" fill="none" stroke="#f7f5f0" stroke-width="2" stroke-linejoin="round"/>
+</svg>
